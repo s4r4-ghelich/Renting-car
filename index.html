@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>furnitures</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+      integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <section class="nav block container">
+      <h2 class="navtitle">MORENT</h2>
+
+      <div class="nav__input">
+        <input
+          type="text"
+          class="search-box icon"
+          placeholder="search something here"
+        />
+      </div>
+      <div class="navfilter">
+        <span class="filter__icon"
+          ><img src="/assest/images/filter-search-icon.svg" alt=""
+        /></span>
+      </div>
+
+      <div class="navicons">
+        <span><img src="/assest/images/Like-icon.svg" alt="" /></span>
+        <span><img src="/assest/images/Like-icon.svg" alt="" /></span>
+        <span><img src="/assest/images/Settings-icon.svg" alt="" /></span>
+      </div>
+      <span class="profile">
+        <img src="/assest/images/Profil.svg" alt="" />
+      </span>
+    </section>
+
+    <section class="platform container block">
+      <div class="first-platform">
+        <h3 class="platform__title">The Best Platform for Car Rent</h3>
+        <div class="platform__description">
+          <p>
+            Ease of doing a car rental safely and reliably. Of course at a low
+            price.
+          </p>
+        </div>
+        <button type="submit" class="btn btn--primary">Rental Car</button>
+        <div class="platform__image">
+          <img src="/assest/images/platform-car.svg" alt="" />
+        </div>
+      </div>
+      <div class="second-platform">
+        <h3 class="platform__title">Easy way to rent a car at a low price</h3>
+        <div class="platform__description">
+          <p>
+            Providing cheap car rental services and safe and comfortable
+            facilities.
+          </p>
+        </div>
+        <button type="submit" class="btn btn--secondary">Rental Car</button>
+
+        <div class="platform__image2">
+          <img src="/assest/images/platform-car2.svg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <form class="locate container block">
+      <div class="pick">
+        <div class="locate__radio">
+          <input type="radio" id="pick" checked />
+          <label for="pick">pick-up</label>
+        </div>
+        <div class="locate__flex">
+          <div class="location locate__input">
+            <label for="location">location</label>
+            <select name="" id="location">
+              <option value="0">iran</option>
+              <option value="1">germany</option>
+              <option value="2">france</option>
+              <option value="3">sanfrancisco</option>
+            </select>
+          </div>
+          <div class="date locate__input">
+            <label for="date">date</label>
+            <input type="date" id="date" />
+          </div>
+          <div class="time locate__input">
+            <label for="time">time</label>
+            <input type="time" id="time" />
+          </div>
+        </div>
+      </div>
+      <span class="badge">
+        <img src="/assest/images/swap.svg" alt="" />
+      </span>
+      <div class="drop">
+        <div class="locate__radio">
+          <input type="radio" id="drop" checked />
+          <label for="drop">Drop-of</label>
+        </div>
+        <div class="locate__flex">
+          <div class="location locate__input">
+            <label for="location">location</label>
+            <select name="" id="location">
+              <option value="0">iran</option>
+              <option value="1">germany</option>
+              <option value="2">france</option>
+              <option value="3">sanfrancisco</option>
+            </select>
+          </div>
+          <div class="date locate__input">
+            <label for="date">date</label>
+            <input type="date" id="date" />
+          </div>
+          <div class="time locate__input">
+            <label for="time">time</label>
+            <input type="time" id="time" />
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <section class="main-structure container block">
+      <div class="first-topic">
+        <h5>populor car</h5>
+        <h6>view all</h6>
+      </div>
+      <div class="smaller-paper">
+        <div class="popular-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="popular__kind">sport</h6>
+
+          <div class="popular__car">
+            <img src="/assest/images/platform-car.svg" alt="" />
+          </div>
+          <div class="paper__icons">
+            <span class="paper__icon">
+              <img src="/assest/images/gas-station.svg" alt="" />90l
+            </span>
+            <span class="paper__icon">
+              <img src="/assest/images/manual.svg" alt="" />Manual
+            </span>
+            <span class="paper__icon">
+              <img src="/assest/images/profile-2user.svg" alt="" />2people
+            </span>
+          </div>
+          <div class="popular__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+
+        <div class="popular-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="popular__kind">sport</h6>
+
+          <div class="popular__car">
+            <img src="/assest/images/platform-car.svg" alt="" />
+          </div>
+          <div class="paper__icons">
+            <span class="paper__icon">
+              <img src="/assest/images/gas-station.svg" alt="" />90l
+            </span>
+            <span class="paper__icon">
+              <img src="/assest/images/manual.svg" alt="" />Manual
+            </span>
+            <span class="paper__icon">
+              <img src="/assest/images/profile-2user.svg" alt="" />2people
+            </span>
+          </div>
+          <div class="popular__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+
+        <div class="popular-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="popular__kind">sport</h6>
+
+          <div class="popular__car">
+            <img src="/assest/images/platform-car.svg" alt="" />
+          </div>
+          <div class="paper__icons">
+            <span class="paper__icon">
+              <img src="/assest/images/gas-station.svg" alt="" />90l
+            </span>
+            <span class="paper__icon">
+              <img src="/assest/images/manual.svg" alt="" />Manual
+            </span>
+            <span class="paper__icon">
+              <img src="/assest/images/profile-2user.svg" alt="" />2people
+            </span>
+          </div>
+          <div class="popular__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+
+        <div class="popular-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="popular__kind">sport</h6>
+
+          <div class="popular__car">
+            <img src="/assest/images/platform-car.svg" alt="" />
+          </div>
+          <div class="paper__icons">
+            <span class="paper__icon">
+              <img src="/assest/images/gas-station.svg" alt="" />90l
+            </span>
+            <span class="paper__icon">
+              <img src="/assest/images/manual.svg" alt="" />Manual
+            </span>
+            <span class="paper__icon">
+              <img src="/assest/images/profile-2user.svg" alt="" />2people
+            </span>
+          </div>
+          <div class="popular__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+      </div>
+      <div class="second-topic"><h5>recomendation car</h5></div>
+      <div class="bigger-paper">
+        <div class="recomendation-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="recomendation__kind">SUV</h6>
+          <div class="mix__recomendation">
+            <div class="popular__car">
+              <img src="/assest/images/recomendation-car.svg" alt="" />
+            </div>
+            <div class="recomendation__icons">
+              <span class="recomendation__icon">
+                <img src="/assest/images/gas-station.svg" alt="" />90l
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/manual.svg" alt="" />Manual
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/profile-2user.svg" alt="" />2people
+              </span>
+            </div>
+          </div>
+          <div class="recomendation__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+
+        <div class="recomendation-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="recomendation__kind">SUV</h6>
+          <div class="mix__recomendation">
+            <div class="popular__car">
+              <img src="/assest/images/recomendation-car.svg" alt="" />
+            </div>
+            <div class="recomendation__icons">
+              <span class="recomendation__icon">
+                <img src="/assest/images/gas-station.svg" alt="" />90l
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/manual.svg" alt="" />Manual
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/profile-2user.svg" alt="" />2people
+              </span>
+            </div>
+          </div>
+          <div class="recomendation__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+
+        <div class="recomendation-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="recomendation__kind">SUV</h6>
+          <div class="mix__recomendation">
+            <div class="popular__car">
+              <img src="/assest/images/recomendation-car.svg" alt="" />
+            </div>
+            <div class="recomendation__icons">
+              <span class="recomendation__icon">
+                <img src="/assest/images/gas-station.svg" alt="" />90l
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/manual.svg" alt="" />Manual
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/profile-2user.svg" alt="" />2people
+              </span>
+            </div>
+          </div>
+          <div class="recomendation__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+
+        <div class="recomendation-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="recomendation__kind">SUV</h6>
+          <div class="mix__recomendation">
+            <div class="popular__car">
+              <img src="/assest/images/recomendation-car.svg" alt="" />
+            </div>
+            <div class="recomendation__icons">
+              <span class="recomendation__icon">
+                <img src="/assest/images/gas-station.svg" alt="" />90l
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/manual.svg" alt="" />Manual
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/profile-2user.svg" alt="" />2people
+              </span>
+            </div>
+          </div>
+          <div class="recomendation__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+
+        <div class="recomendation-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="recomendation__kind">SUV</h6>
+          <div class="mix__recomendation">
+            <div class="popular__car">
+              <img src="/assest/images/recomendation-car.svg" alt="" />
+            </div>
+            <div class="recomendation__icons">
+              <span class="recomendation__icon">
+                <img src="/assest/images/gas-station.svg" alt="" />90l
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/manual.svg" alt="" />Manual
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/profile-2user.svg" alt="" />2people
+              </span>
+            </div>
+          </div>
+          <div class="recomendation__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+
+        <div class="recomendation-paper">
+          <div class="popular__header">
+            <h3>koenigsegg</h3>
+            <span class="popular__like">
+              <img src="/assest/images/empety-like.svg" alt="" />
+            </span>
+          </div>
+          <h6 class="recomendation__kind">SUV</h6>
+          <div class="mix__recomendation">
+            <div class="popular__car">
+              <img src="/assest/images/recomendation-car.svg" alt="" />
+            </div>
+            <div class="recomendation__icons">
+              <span class="recomendation__icon">
+                <img src="/assest/images/gas-station.svg" alt="" />90l
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/manual.svg" alt="" />Manual
+              </span>
+              <span class="recomendation__icon">
+                <img src="/assest/images/profile-2user.svg" alt="" />2people
+              </span>
+            </div>
+          </div>
+          <div class="recomendation__payment">
+            <p>$80.00 / <span>day</span></p>
+            <button type="submit" class="btn btn--primary">Rental Car</button>
+          </div>
+        </div>
+      </div>
+      <div class="main-button">
+        <button type="submit" class="btn btn--primary">Rental Car</button>
+      </div>
+    </section>
+
+    <footer class="block">
+      <div class="main-footer container">
+        <div class="footer__title">
+          <h2>MORENT</h2>
+          <p>
+            Our vision is to provide convenience and help increase your sales
+            business.
+          </p>
+        </div>
+        <div class="footer__items">
+          <div class="about footer-item">
+            <h6>Aboat</h6>
+            <a href="#">How it works</a><a href="#">Featured</a
+            ><a href="#">Partnership</a><a href="#"> Bussiness Relation</a>
+          </div>
+          <div class="socials footer-item">
+            <h6>socials</h6>
+            <a href="#">Discord</a><a href="#">Facebook</a
+            ><a href="#">Twitter</a><a href="#">Instagram</a>
+          </div>
+          <div class="community footer-item">
+            <h6>community</h6>
+            <a href="#">Events </a><a href="#">Invite a friend</a
+            ><a href="#">Podcast</a><a href="#">Blog</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
